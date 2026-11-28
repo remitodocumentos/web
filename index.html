@@ -261,7 +261,7 @@ dialog .btn{margin-top:8px}
           <label class="consent"><input id="f-ok" type="checkbox" required>
             <span>Autorizo el tratamiento de mis datos para contactarme sobre mi solicitud, según la <button type="button" class="linklike priv-open">política de privacidad</button> (Ley 1581 de 2012).</span></label>
           <button class="btn btn-wa btn-block">📲 Recibir mi diagnóstico gratis por WhatsApp</button>
-          <p class="mini">Se abre WhatsApp con tu resumen listo para enviar. El diagnóstico es una sesión de 20 minutos por Zoom, sin costo ni compromiso.</p>
+          <p class="mini">Se abre WhatsApp con tu resumen listo para enviar. El diagnóstico es una sesión de 20 min por Zoom, sin costo ni compromiso.</p>
         </form>
       </div>
     </div>
@@ -466,13 +466,13 @@ $("qback").onclick = () => { if(i > 0){ i--; render(); } };
 //  e.preventDefault();
 //  const msg = "Hola, soy " + $("f-nombre").value.trim() + " (" + $("f-ciudad").value + "). Hice el test Dokoro: visa " +
 //    Q[0].o[ans[0]][0] + ", " + Q[1].o[ans[1]][0] + ", puntaje " + score + "/100 (" + tier + "). Tel: " + $("f-tel").value.trim() +
-//    ". Quiero mi diagnóstico gratuito de 20 minutos.";
+//    ". Quiero mi diagnóstico gratuito de 20 min.";
 //  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(msg), "_blank");
 //};
 $("lead").onsubmit = e => {
   e.preventDefault();
   const msg =
-    "Hola, dokoro.site te envia el resultado del Test Consular:\n" +
+    "Hola, vengo de dokoro.site con mi Test Consular:\n" +
     "• Envío: " + $("f-nombre").value.trim() + " | Ciudad: " + $("f-ciudad").value + " | Tel: " + $("f-tel").value.trim() + "\n" +
     "• P1 País: " + Q[0].o[ans[0]][0] + "\n" +
     "• P2 Personas: " + Q[1].o[ans[1]][0] + "\n" +
@@ -481,7 +481,7 @@ $("lead").onsubmit = e => {
     "• P5 Viajes: " + Q[4].o[ans[4]][0] + "\n" +
     "• P6 Negaciones: " + Q[5].o[ans[5]][0] + "\n" +
     "• P7 Plazo: " + Q[6].o[ans[6]][0] + "\n" +
-    "• Puntaje: " + score + "/100 (Nivel " + tier + "). Quiero programar la entrevista personalizada de 20 minutos gratis. ENVIAR";
+    "• Puntaje: " + score + "/100 (Nivel " + tier + "). Quiero mi diagnóstico gratuito de 20 minutos.";
   window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(msg), "_blank");
 };
 
@@ -507,3 +507,4 @@ render();
 </script>
 </body>
 </html>
+
