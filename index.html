@@ -466,13 +466,13 @@ $("qback").onclick = () => { if(i > 0){ i--; render(); } };
 //  e.preventDefault();
 //  const msg = "Hola, soy " + $("f-nombre").value.trim() + " (" + $("f-ciudad").value + "). Hice el test Dokoro: visa " +
 //    Q[0].o[ans[0]][0] + ", " + Q[1].o[ans[1]][0] + ", puntaje " + score + "/100 (" + tier + "). Tel: " + $("f-tel").value.trim() +
-//    ". Quiero mi diagnóstico gratuito de 20 min.";
+//    ". Quiero mi diagnóstico gratuito de 20 minutos.";
 //  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(msg), "_blank");
 //};
 $("lead").onsubmit = e => {
   e.preventDefault();
   const msg =
-    "Hola, vengo de dokoro.site con mi Test Consular:\n" +
+    "Hola, dokoro.site te envia el resultado del Test Consular:\n" +
     "• Envío: " + $("f-nombre").value.trim() + " | Ciudad: " + $("f-ciudad").value + " | Tel: " + $("f-tel").value.trim() + "\n" +
     "• P1 País: " + Q[0].o[ans[0]][0] + "\n" +
     "• P2 Personas: " + Q[1].o[ans[1]][0] + "\n" +
@@ -481,7 +481,8 @@ $("lead").onsubmit = e => {
     "• P5 Viajes: " + Q[4].o[ans[4]][0] + "\n" +
     "• P6 Negaciones: " + Q[5].o[ans[5]][0] + "\n" +
     "• P7 Plazo: " + Q[6].o[ans[6]][0] + "\n" +
-    "• Puntaje: " + score + "/100 (Nivel " + tier + "). Quiero mi diagnóstico gratuito de 20 min.";
+    "• Puntaje: " + score + "/100 (Nivel " + tier + "). Quieres la entrevista personalizada gratuito de 20 minutos?
+    <a href="https://cal.com/hedc64/30min">Solicitala Aqui</a>.";
   window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(msg), "_blank");
 };
 
